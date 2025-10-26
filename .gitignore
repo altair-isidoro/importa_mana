@@ -1,0 +1,25 @@
+# .gitignore
+# Python
+__pycache__
+.py[cod]
+$py.class
+.so
+.Python
+env
+venv
+.venv
+
+# Streamlit
+.streamlit
+
+# Sensitive data
+config.py
+.key
+.pem
+
+# Logs
+.log
+
+# Database
+.db
+.sqlite3
